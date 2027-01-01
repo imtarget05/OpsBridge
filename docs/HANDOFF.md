@@ -3,7 +3,9 @@
 - Repository: https://github.com/imtarget05/OpsBridge
 - Base SHA: `7d33d155eda12c3b173cf9422722a5ffd1c5a0a2`
 - Branch: `feat/supplier-reconciliation-case`
-- Evidence commit: `331d7b28e4379cb493169268c44bccb81d95e7e5`
+- Test code SHA: `7d33d155eda12c3b173cf9422722a5ffd1c5a0a2`
+- Case-study commit: `331d7b28e4379cb493169268c44bccb81d95e7e5`
+- Handoff completion commit: `69818554a365bd1ad25b146c1f43390bfa3b40c9`
 - No push, new PR, merge, or deployment.
 - Case: three-way supplier reconciliation with concurrent receipt-stock
   allocation and human-reviewed discrepancies.
@@ -23,7 +25,8 @@ No production code or dependency was changed.
 - `dotnet test tests/OpsBridge.IntegrationTests/OpsBridge.IntegrationTests.csproj --filter FullyQualifiedName~E2E_ConcurrentReconciliations_CompeteForReceiptStock_PreventsOverAllocation --logger "console;verbosity=normal"`
   — one Testcontainers test passed; two invoices for 70 PCS each raced
   against a 100-PCS synthetic receipt; final allocation 70 PCS, remaining 30.
-- `git diff --check` — passed before commit.
+- `git diff --check` — passed before the case-study commit; repeat after this
+  handoff correction.
 
 The integration fixture creates disposable PostgreSQL 15 and RabbitMQ
 containers. Restore/build emitted NU1903 for
