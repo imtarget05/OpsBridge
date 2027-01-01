@@ -20,7 +20,7 @@
 > evidence is filed separately:
 >
 > - **FlashSale** → `docs/RECRUITER-EVIDENCE.md`, `docs/benchmarks/`, `docs/findings/`, `docs/adr/001-016` + `docs/adr/019`
-> - **OpsBridge** → `docs/evidence/ci-verification.md`, `docs/known-issues.md`, `docs/requirements/`, `docs/adr/017-018`, `docs/adr/020-021`
+> - **OpsBridge** → `docs/evidence/ci-verification.md`, `docs/known-issues.md`, `docs/requirements/`, `docs/adr/017-018`, `docs/adr/020-021`, [supplier reconciliation case](docs/CASE_STUDY.md)
 >
 > If the history is ever split, the **FlashSale-only** lineage stays at
 > **<https://github.com/imtarget05/FlashSale-Backend>** and the **OpsBridge**
